@@ -9,3 +9,6 @@
 ## Структура
 - `src/` — Java класове (Model, Repository, Service, GUI)
 - `database.sql` — скрипт за създаване на базата `nikon_lenses_db` и таблицата `lenses`
+
+## Демонстрация
+youtube: https://youtu.be/1AxsITO63OQ
